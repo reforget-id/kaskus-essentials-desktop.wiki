@@ -24,10 +24,10 @@
 Fitur default adalah fitur yang aktif secara default tanpa ada pengaturan untuk mengaktifkan maupun menonaktifkannya.
 
 #### Single Quote  
-Sesuai namanya, fitur ini digunakan untuk membalas postingan seseorang dengan cara mengutip post tersebut di postingan baru. Normalnya, Kaskus hanya memperbolehkan untuk mengutip lebih dari satu post atau biasa disebut dengan Multi Quote. Jika hanya satu post maka akan dianggap sebagai reply (balasan). Tombol single quote dan multi quote juga ditambahkan ke dalam reply di nested comments. Sangat Berguna jika pembicaraan di dalam nested comments mulai _out of topic_.
+Sesuai namanya, fitur ini digunakan untuk membalas postingan seseorang dengan cara mengutip post tersebut di postingan baru. Normalnya, Kaskus hanya memperbolehkan untuk mengutip lebih dari satu post atau biasa disebut dengan Multi Quote. Jika hanya satu post maka akan dianggap sebagai reply (balasan). Tombol single quote dan multi quote juga ditambahkan ke dalam reply di nested comments. Sangat Berguna jika pembicaraan di dalam nested comments mulai _out of topic_.  
 
 ![image](https://user-images.githubusercontent.com/58993868/156923958-80eb3d06-1f64-49fa-8713-9da90708edb0.png)  
-
+:----------:
 ![image](https://user-images.githubusercontent.com/58993868/156924031-208465c8-9f8f-4ebf-8bc1-5a3806844606.png)
 
 ***
@@ -48,13 +48,13 @@ menuju ke
 Di setiap reply dan juga bagian reputasi diberikan garis pemisah agar kaskuser bisa melihat reply dengan nyaman. Ukuran kotak small reply juga sedikit diperbesar agar lebih nyaman saat mengetik.
 
 ![image](https://user-images.githubusercontent.com/58993868/156924289-813c940f-be11-471d-be09-ea6caf806571.png)
-
+:----------:
 ***
 
 #### Scroll to Button  
 Tombol Scroll to Top/Bottom terdapat di dalam nested comments. Berfungsi sebagai tombol pintasan untuk menuju ke reply pertama maupun reply terakhir. Dengan mengatur setting [scroll behavior](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) pada jendela setting, kita bisa memilih untuk menggunakan mode 'instant' atau 'smooth' saat scroll dilakukan.
 
 ![image](https://user-images.githubusercontent.com/58993868/156924230-be8006ba-2359-4b61-9e45-f7071f775472.png)
-
+:----------:
 ![image](https://user-images.githubusercontent.com/58993868/156924248-2f1082c0-399e-44ec-9f66-b5dab67564ad.png)
 
