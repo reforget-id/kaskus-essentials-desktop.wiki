@@ -1,3 +1,5 @@
+## Fitur
+
 * **Tampilan Hot Thread yang lebih lebar pada halaman Homepage dan Channel** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
 * **Tombol single quote di post dan single/multi quote di dalam reply** [Lihat Penjelasan](#single-quote) 
 * **Redirect url `show_post` tanpa parameter `child_id` dari notifikasi** [Lihat Penjelasan](#post-redirect)
