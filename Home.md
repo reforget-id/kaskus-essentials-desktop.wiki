@@ -1,17 +1,17 @@
 ## Fitur
 
-* **Tampilan Hot Thread yang lebih lebar pada halaman Homepage dan Channel** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
+* **Tampilan Hot Thread yang lebih lebar pada halaman Homepage dan Channel** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#hot-thread-lebih-lebar) 
 * **Tombol single quote di post dan single/multi quote di dalam reply** [Lihat Penjelasan](#single-quote) 
 * **Redirect url `show_post` tanpa parameter `child_id` dari notifikasi** [Lihat Penjelasan](#post-redirect)
-* **Floating action button untuk kotak quick reply** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
-* **Menyembunyikan post yang dihapus oleh moderator** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
-* **Membuka nested comments saat loading secara otomatis** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
+* **Floating action button untuk kotak quick reply** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#floating-action-button) 
+* **Menyembunyikan post yang dihapus oleh moderator** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#sembunyikan-post-yang-dihapus) 
+* **Membuka nested comments saat loading secara otomatis** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#buka-nested-comments-otomatis) 
 * **Memoles sedikit tampilan reply dan nested comments** [Lihat Penjelasan](#nested-comments)
-* **Nested comments mode scroll** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
+* **Nested comments mode scroll** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#nested-comments-mode-scroll) 
 * **Tombol navigasi scroll to top/bottom di dalam nested comments** [Lihat Penjelasan](#scroll-to-button)  
-* **Fitur Go to Page di dalam thread** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
-* **Membuka last post di tab baru** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
-* **Mengubah tujuan dari tombol "Go to lastpost"** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki) 
+* **Fitur Go to Page di dalam thread** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#go-to-page) 
+* **Membuka last post di tab baru** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#go-to-last-post-di-tab-baru) 
+* **Mengubah tujuan dari tombol "Go to lastpost"** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#tujuan-go-to-last-post) 
 
 ## Todo
 * Quote in Reply (normal quote di dalam nested comments)
