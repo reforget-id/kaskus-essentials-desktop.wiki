@@ -41,7 +41,7 @@ Mengubah tujuan dari tombol _Go to last post_.
 
 ***
 
-#### Go to Last Post di Tab Baru
+#### Go to Last Post di tab baru
 Membuka _last post_ di tab baru saat mengklik tombol _Go to Last Post_.  
 
 **Default: `aktif`**
@@ -51,11 +51,11 @@ Membuka _last post_ di tab baru saat mengklik tombol _Go to Last Post_.
 ### Thread
 Fitur pada halaman thread
 
-#### Sembunyikan Post yang Dihapus
+#### Sembunyikan post yang dihapus
 Menyembunyikan (lebih tepatnya menghapus) post yang dihapus oleh Moderator Kaskus agar thread terlihat lebih bersih. Juga berlaku pada reply.
 
-**Pilihan: `Hanya Post tanpa nested comment | Post beserta nested commentsnya | Tidak`**  
-**Default: `Hanya Post tanpa nested comment`**
+**Pilihan: `Hanya post tanpa nested comment | Post beserta nested commentsnya | Tidak`**  
+**Default: `Hanya post tanpa nested comment`**
 
 * **`Hanya Post tanpa nested comment`**  
   Hanya menyembunyikan _post yang dihapus_ jika post tersebut tidak memiliki nested comments.
@@ -92,8 +92,8 @@ Fitur spesifik pada nested comments dalam thread.
 #### Buka nested comments otomatis
 Membuka nested comments secara otomatis saat loading.  
 
-**Pilihan: `Hanya Post | Termasuk post yang dihapus | Tidak`**  
-**Default: `Hanya Post`**  
+**Pilihan: `Hanya post | Termasuk post yang dihapus | Tidak`**  
+**Default: `Hanya post`**  
 
 * **`Hanya Post`**  
   Buka seluruh nested comments kecuali nested comments pada post yang telah dihapus. 
@@ -104,7 +104,7 @@ Membuka nested comments secara otomatis saat loading.
 
 ***
 
-#### Aturan Jumlah Balasan  
+#### Aturan jumlah balasan  
 Membuka nested comments otomatis saat loading termasuk operasi yang cukup memberatkan loading terutama pada PC yang kurang powerful. Maka, untuk mengurangi beban loading, setting ini dibuat untuk mengatur nested comments mana saja yang akan dibuka berdasarkan jumlah balasannya.  
 
 **Pilihan: `1...20+`**  
@@ -120,7 +120,7 @@ Saat membuka thread dari url `/post/{post_id}` dan `/lastpost/{thread_id}`, dua 
 
 ***
 
-#### Scroll Behavior  
+#### Scroll behavior  
 Scroll behaviour untuk tombol _Scroll to top/bottom_. Tidak ada hubungannya dengan nested comments mode scroll.  
 
 **Pilihan: `instant | smooth`**  
@@ -133,7 +133,7 @@ Scroll behaviour untuk tombol _Scroll to top/bottom_. Tidak ada hubungannya deng
 
 ***
 
-#### Nested Comments Mode Scroll  
+#### Nested Comments mode scroll  
 Gunakan mode scroll pada nested comments agar thread tidak terlalu panjang.  
 
 **Default: `aktif`**  
