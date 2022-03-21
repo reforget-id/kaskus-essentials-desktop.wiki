@@ -3,7 +3,7 @@
 ![image](https://user-images.githubusercontent.com/58993868/159240098-bb3a69d2-0e77-46dc-a3d7-454391d27186.png)
 :----------:
 
-Jendela setting dapat dibuka melalui ikon userscript manager (tampermokey atau violentmonkey) saat berada di situs kaskus. Saat script aktif maka akan terdapat pilihan _"Open settings"_. Setting akan hanya akan tersimpan jika menekan tombol _Save_.
+Jendela setting dapat dibuka melalui ikon userscript manager (tampermokey atau violentmonkey) saat berada di situs kaskus. Saat script aktif maka akan terdapat pilihan **_"Open settings"_**. Setting hanya akan tersimpan jika menekan tombol _Save_.
 
 ***
 
