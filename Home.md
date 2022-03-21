@@ -12,10 +12,10 @@
 * **Fitur Go to Page di dalam thread** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#go-to-page) 
 * **Membuka last post di tab baru** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#go-to-last-post-di-tab-baru) 
 * **Mengubah tujuan dari tombol "Go to lastpost"** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#tujuan-go-to-last-post) 
+* **Melihat pemberi reputasi di reply** [Lihat Setting](https://github.com/reforget-id/kaskus-essentials-desktop/wiki/Setting#tampilkan-pemberi-reputasi)
 
 ## Todo
 * Quote in Reply (normal quote di dalam nested comments)
-* Tampilkan pemberi reputasi di reply
 * Kaskus Plus Smilies
 
 ***
