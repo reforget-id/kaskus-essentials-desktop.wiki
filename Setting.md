@@ -1,6 +1,6 @@
 ## Jendela Setting
 
-![image](https://user-images.githubusercontent.com/58993868/157241623-f8b69d4a-3ef0-4213-874c-4f4d368f55a8.png)
+![image](https://user-images.githubusercontent.com/58993868/159240098-bb3a69d2-0e77-46dc-a3d7-454391d27186.png)
 :----------:
 
 Jendela setting dapat dibuka melalui ikon userscript manager (tampermokey atau violentmonkey) saat berada di situs kaskus. Saat script aktif maka akan terdapat pilihan _"Open settings"_. Setting akan hanya akan tersimpan jika menekan tombol _Save_.
@@ -139,4 +139,14 @@ Gunakan mode scroll pada nested comments agar thread tidak terlalu panjang.
 **Default: `aktif`**  
 
 ![image](https://user-images.githubusercontent.com/58993868/157267236-dc5e8685-3ded-400b-824e-44cb47145ae1.png)
+:----------:
+
+***
+
+#### Tampilkan pemberi reputasi  
+Lihat pemberi reputasi pada reply (balasan).   
+
+**Default: `aktif`**  
+
+![image](https://user-images.githubusercontent.com/58993868/159240654-8ac7d916-803a-4733-a2bc-5cdb40287235.png)
 :----------:
